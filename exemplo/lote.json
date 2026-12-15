@@ -1,0 +1,16 @@
+{
+  "arquivos": [
+    "Foto Férias Praia.JPG",
+    "Foto Férias Montanha.JPG",
+    "PRAIA.jpg",
+    "praia.JPG",
+    "Relatório Final (2).pdf",
+    "IMG_2041.png",
+    "ja-esta-bom.txt"
+  ],
+  "regras": {
+    "caixa": "minusculas",
+    "remover_acentos": true,
+    "trocar": [[" ", "-"]]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "padrao": "ferias-{n}",
+  "caixa": "minusculas",
+  "remover_acentos": true,
+  "sequencia_inicio": 1,
+  "sequencia_largura": 3
+}

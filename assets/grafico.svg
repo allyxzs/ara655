@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="366" viewBox="0 0 760 366" role="img">
+<rect width="760" height="366" fill="#f7f2e7"/>
+<text x="32" y="40" font-family="Georgia, serif" font-size="24" fill="#33261d">ARA 655 · prévia da demonstração</text>
+<text x="32" y="64" font-family="monospace" font-size="13" fill="#5a5648">7 arquivos · 4 renomeados · 1 iguais · 2 conflitos</text>
+<text x="178" y="114" text-anchor="end" font-family="monospace" font-size="13" fill="#33261d">renomeados</text>
+<rect x="190" y="96" width="420" height="24" rx="3" fill="#b5533c"/>
+<text x="620" y="114" font-family="monospace" font-size="13" fill="#33261d">4</text>
+<text x="178" y="154" text-anchor="end" font-family="monospace" font-size="13" fill="#33261d">iguais</text>
+<rect x="190" y="136" width="105" height="24" rx="3" fill="#7d8b74"/>
+<text x="305" y="154" font-family="monospace" font-size="13" fill="#33261d">1</text>
+<text x="178" y="194" text-anchor="end" font-family="monospace" font-size="13" fill="#33261d">conflitos</text>
+<rect x="190" y="176" width="210" height="24" rx="3" fill="#a31621"/>
+<text x="410" y="194" font-family="monospace" font-size="13" fill="#33261d">2</text>
+<text x="32" y="242" font-family="monospace" font-size="13" fill="#5a5648">etiquetas que saem da rotuladora (prévia, nada renomeado de verdade):</text>
+<rect x="32" y="256" width="330" height="24" rx="4" fill="#fffdf4" stroke="#b5533c" stroke-width="2"/>
+<text x="44" y="273" font-family="monospace" font-size="13" fill="#33261d">Foto Férias Praia.JPG → foto-ferias-praia.jpg</text>
+<rect x="32" y="286" width="330" height="24" rx="4" fill="#fffdf4" stroke="#b5533c" stroke-width="2"/>
+<text x="44" y="303" font-family="monospace" font-size="13" fill="#33261d">Foto Férias Montanha.JPG → foto-ferias-montanha.jpg</text>
+<rect x="32" y="316" width="330" height="24" rx="4" fill="#fffdf4" stroke="#b5533c" stroke-width="2"/>
+<text x="44" y="333" font-family="monospace" font-size="13" fill="#33261d">Relatório Final (2).pdf → relatorio-final-(2).pdf</text>
+</svg>
